@@ -1,69 +1,61 @@
-# Cutout Animation Skill
+# Collage Intro Reel
 
-Create short, vertical **paper-collage introduction reels** from a script, voiceover, and photo. This repository contains the **Collage Intro Reel** skill, which turns a person's introduction into a lively video with animated photo cutouts, textured backgrounds, playful stickers, word-synced text, and sound effects.
+Want to make a fun introduction video? This skill helps make one!
 
-It is designed for creator introductions, “meet the team” videos, personal profiles, and “this is [Name]” reels.
+It turns a person's **words, voice recording, and photo** into a short video that looks like a handmade paper collage. It can add moving words, stickers, colourful backgrounds, and little sound effects.
 
-## What it creates
+## Get the files
 
-- Vertical 9:16 introduction videos, designed for Instagram Reels and similar formats.
-- Animated cutouts made from the person's photo, with a subtle stop-motion-style movement.
-- Handmade-looking collage backgrounds, stickers, doodles, and visual accents.
-- Word-by-word typography and visual elements timed to the voiceover.
-- Sound effects that complement the animations and transitions.
+You do **not** need to know how GitHub works. Just use one of the links below.
 
-## Two ways to use the skill
+### 1. Download the ready-to-use skill
 
-**1. Make a reel from your materials**
+[**Download collage-intro-reel.skill**](https://github.com/roonvie/Cutout-animation-skill/raw/refs/heads/main/collage-intro-reel.skill)
 
-Provide an introduction script, the matching voiceover, and at least one photo. Optional images and other assets can also be included. The skill prepares the cutouts and storyboard, previews the composition, renders the video, and checks the result.
+This is the packaged skill file. Save it to your device.
 
-**2. Start with an idea, not a script**
+### 2. Read the instructions
 
-Provide the person's name and a few details. The skill can ask a short set of questions, write an introduction script, and provide recording guidance. Once the voiceover and photo are ready, use the first workflow to make the reel.
+[**Open SKILL.md**](https://github.com/roonvie/Cutout-animation-skill/blob/main/SKILL.md)
 
-## Files in this repository
+Want to save the instructions as a file? Open that page, click the **Raw** button, then right-click the page and choose **Save as**.
 
-| File | Description |
-| --- | --- |
-| [`collage-intro-reel.skill`](./collage-intro-reel.skill) | Complete packaged skill, including its supporting scripts, references, and example templates. Recommended for installation. |
-| [`SKILL.md`](./SKILL.md) | Readable Markdown instructions for the skill. |
-| [`both skill files.zip`](./both%20skill%20files.zip) | ZIP archive provided with the repository. |
+## What does this skill make?
 
-The `.skill` package and `SKILL.md` are two forms of the **same skill**, not two separate skills. The packaged `.skill` file is the recommended option because it includes the supporting project files.
+It can make a vertical introduction video with:
 
-## Getting started
+- A photo of the person, cut out from its background.
+- Colourful paper-like backgrounds.
+- Stickers and little drawings.
+- Words that appear along with the voice.
+- Small sound effects.
 
-1. Download [`collage-intro-reel.skill`](./collage-intro-reel.skill).
-2. Import it into an AI environment that supports `.skill` packages.
-3. Provide a script, the corresponding voiceover, and a photo. Add optional assets when needed.
-4. Follow the skill's workflow to prepare, preview, render, and check the final video.
+The finished video is made for a phone screen, in a 9:16 vertical shape.
 
-To follow the instructions manually, open [`SKILL.md`](./SKILL.md).
+## What do you need?
 
-## Style and output
+To make a video, prepare:
 
-The skill aims for a handmade paper-collage look rather than a standard talking-head edit. It uses textured backgrounds, photo cutouts, sticker-like visuals, expressive typography, quick transitions, and sound effects.
+1. A short script (the words to be spoken).
+2. A voice recording reading the script.
+3. One clear photo of the person.
+4. Any extra pictures or stickers you want to include (optional).
 
-The intended final format is **1080 × 1920 (9:16), 30 fps**. The workflow includes a preview and quality checks for visual layout, word timing, and audio before delivery.
+You can also start with just a person's name. The skill can ask a few questions and help write an introduction script first.
 
-## Best suited for
+## How to use it
 
-- Creator and personal-brand introductions
-- “Meet the team” and new-member introductions
-- About-me and profile reels
-- Short personal biographies
+1. Download the `.skill` file using the link above.
+2. Add or install the skill in an AI tool that supports skill files.
+3. Give it your script, voice recording, and photo.
+4. Follow its instructions to make the video.
 
-## What it is not for
+The exact way to add a skill depends on the AI tool you use.
 
-This skill is specifically for vertical collage-style introduction videos. It is not intended for horizontal videos, screen recordings, or edits focused on existing talking-head footage.
+## A small note
 
-## Responsible use
-
-- Use only personal details provided by the person being introduced. Do not invent biographical facts.
-- Use photos, logos, music, and other third-party assets only when you have permission to use them.
-- The supplied photo and voice recording should be used only to create the requested reel.
+This project is made for creating introduction videos. It should not make up facts about a real person. Only use photos, voices, music, and other materials you have permission to use.
 
 ---
 
-Made for creator introductions with a playful, handcrafted collage aesthetic.
+Made by [@roonvie](https://github.com/roonvie).
