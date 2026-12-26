@@ -1,61 +1,54 @@
-# Collage Intro Reel
+# Cutout Animation Skill
 
-Want to make a fun introduction video? This skill helps make one!
+Make a fun introduction video with a person's photo, voice recording,
+and script.
 
-It turns a person's **words, voice recording, and photo** into a short video that looks like a handmade paper collage. It can add moving words, stickers, colourful backgrounds, and little sound effects.
+This skill creates a short, vertical paper-collage video with moving
+photo cutouts, colourful backgrounds, stickers, words that appear with
+the voice, and sound effects.
 
-## Get the files
+## Download the files
 
-You do **not** need to know how GitHub works. Just use one of the links below.
+**Start here: download both files together.**
 
-### 1. Download the ready-to-use skill
+[**Download ZIP: both skill
+files**](https://github.com/roonvie/Cutout-animation-skill/raw/refs/heads/main/both%20skill%20files.zip)
 
-[**Download collage-intro-reel.skill**](https://github.com/roonvie/Cutout-animation-skill/raw/refs/heads/main/collage-intro-reel.skill)
+[**Download the ready-to-use .skill
+file**](https://github.com/roonvie/Cutout-animation-skill/raw/refs/heads/main/collage-intro-reel.skill)
+[**Download the SKILL.md
+instructions**](https://github.com/roonvie/Cutout-animation-skill/raw/refs/heads/main/SKILL.md)
 
-This is the packaged skill file. Save it to your device.
+## What is this?
 
-### 2. Read the instructions
+Think of it as a little video-making helper. Give it: - A short script
+(the words to say). - A voice recording of those words. - A photo of the
+person.
 
-[**Open SKILL.md**](https://github.com/roonvie/Cutout-animation-skill/blob/main/SKILL.md)
-
-Want to save the instructions as a file? Open that page, click the **Raw** button, then right-click the page and choose **Save as**.
-
-## What does this skill make?
-
-It can make a vertical introduction video with:
-
-- A photo of the person, cut out from its background.
-- Colourful paper-like backgrounds.
-- Stickers and little drawings.
-- Words that appear along with the voice.
-- Small sound effects.
-
-The finished video is made for a phone screen, in a 9:16 vertical shape.
-
-## What do you need?
-
-To make a video, prepare:
-
-1. A short script (the words to be spoken).
-2. A voice recording reading the script.
-3. One clear photo of the person.
-4. Any extra pictures or stickers you want to include (optional).
-
-You can also start with just a person's name. The skill can ask a few questions and help write an introduction script first.
+It helps turn them into a lively introduction video. You can also give
+it extra pictures if you want.
 
 ## How to use it
 
-1. Download the `.skill` file using the link above.
-2. Add or install the skill in an AI tool that supports skill files.
-3. Give it your script, voice recording, and photo.
-4. Follow its instructions to make the video.
+1.  Download the `.skill` file above.
+2.  Add it to an AI tool that supports skill files.
+3.  Give the skill your script, voice recording, and photo.
+4.  Follow its instructions to create the video.
 
-The exact way to add a skill depends on the AI tool you use.
+The ZIP contains both skill-file versions together. The `.skill` file is
+the ready-to-use package. `SKILL.md` is the readable instruction file.
 
-## A small note
+## What kind of video does it make?
 
-This project is made for creating introduction videos. It should not make up facts about a real person. Only use photos, voices, music, and other materials you have permission to use.
+-   Tall videos made for phone screens.
+-   Photo cutouts that move.
+-   Paper-like backgrounds, stickers, and doodles.
+-   Words that appear in time with the voice.
+-   Little sound effects.
 
----
+Use only details, photos, and other materials you have permission to
+use. The skill should never invent facts about a real person.
+
+------------------------------------------------------------------------
 
 Made by [@roonvie](https://github.com/roonvie).
